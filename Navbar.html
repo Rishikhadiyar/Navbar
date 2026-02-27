@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=
+    , initial-scale=1.0">
+    <title>nav bar</title>
+    <style>
+        body {
+
+            background-image: url(https://img.freepik.com/free-vector/night-landscape-with-lake-mountains-trees-coast-vector-cartoon-illustration-nature-scene-with-coniferous-forest-river-shore-rocks-moon-stars-dark-sky_107791-8253.jpg?semt=ais_se_enriched&w=740&q=80);
+            background-size: cover;
+        }
+
+        .c1 {
+            height: 150px;
+            width: 100%;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: top-right;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 1000;
+
+            /* 🔥 ADDED for background blur */
+            backdrop-filter: blur(8px);
+            background: rgba(0, 0, 0, 0.3);
+        }
+
+        ul {
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            padding: 0px, 20px;
+        }
+
+        a {
+            padding: 0px 20px;
+            text-decoration: none;
+            font-size: 30px;
+            color: white;
+        }
+
+        a:hover {
+            color: white;
+            background-color: black;
+            border-radius: 10px;
+        }
+
+        /* 🔥 MOBILE RESPONSIVE NAVIGATION */
+        @media (max-width: 768px) {
+            ul {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 150px;
+                right: 0;
+                background: rgba(0, 0, 0, 0.7);
+                padding: 20px;
+                width: 200px;
+                border-radius: 10px;
+            }
+
+            ul.show {
+                display: flex;
+            }
+
+            a {
+                font-size: 22px;
+                padding: 10px 0;
+            }
+
+            /* 🔥 Hamburger icon */
+            #menu-btn {
+                display: block;
+                font-size: 40px;
+                color: white;
+                cursor: pointer;
+                margin-right: 20px;
+            }
+        }
+
+        /* 🔥 Desktop: hide hamburger */
+        #menu-btn {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="c1">
+
+        <img style="width: 150px; height: 150px;" src="https://upload.wikimedia.org/wikipedia/commons/e/e3/Logo_vector.png" alt=" view ">
+
+        <!-- 🔥 Hamburger Menu Button -->
+        <div id="menu-btn">&#9776;</div>
+
+        <ul id="nav-links">
+            <li><a href="https://in.linkedin.com/in/rishi-khadiyar-a1b483333">Home</a></li>
+            <li><a href="Contactno.html">Contact</a></li>
+            <li><a href="aboutme.html">About</a></li>
+            <li><a href="FavAnime.html">Project</a></li>
+        </ul>
+
+    </div>
+
+    <!-- 🔥 Page Content -->
+    <div style="height: 200vh; padding-top: 180px;">
+        <!-- Your landing page content goes here -->
+    </div>
+
+    <!-- 🔥 INTERACTIVE MENU SCRIPT -->
+    <script>
+        const menuBtn = document.getElementById("menu-btn");
+        const navLinks = document.getElementById("nav-links");
+
+        menuBtn.addEventListener("click", () => {
+            navLinks.classList.toggle("show");
+        });
+    </script>
+
+</body>
+
+</html>
+
